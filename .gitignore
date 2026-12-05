@@ -1,0 +1,16 @@
+bin/
+out/
+build/
+*.class
+sources.txt
+.idea/
+*.iml
+.vscode/
+.settings/
+.metadata/
+.classpath
+.project
+logs/
+*.log
+Thumbs.db
+desktop.ini
